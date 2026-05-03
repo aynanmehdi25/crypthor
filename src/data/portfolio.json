@@ -1,0 +1,21 @@
+{
+  "totalBalance": 18540.25,
+  "totalProfit": 2784.87,
+  "assets": [
+    {
+      "symbol": "BTC",
+      "amount": 0.15,
+      "avgPrice": 58000.00
+    },
+    {
+      "symbol": "ETH",
+      "amount": 2.5,
+      "avgPrice": 2200.00
+    },
+    {
+      "symbol": "SOL",
+      "amount": 25.0,
+      "avgPrice": 120.00
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-brand-black text-white antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+
+  /* Bloomberg-style custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-brand-black;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-brand-zinc-900 rounded-full hover:bg-brand-zinc-950;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-brand-zinc-950 border border-white/10 rounded-10px;
+  }
+  
+  .glow-lime {
+    box-shadow: 0 0 20px rgba(191, 245, 73, 0.15);
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "ohlc": [
+    { "time": "10:00", "open": 2510.30, "high": 2530.45, "low": 2505.12, "close": 2525.14, "volume": 120 },
+    { "time": "10:15", "open": 2525.14, "high": 2545.00, "low": 2520.00, "close": 2540.30, "volume": 150 },
+    { "time": "10:30", "open": 2540.30, "high": 2555.45, "low": 2535.12, "close": 2545.14, "volume": 110 },
+    { "time": "10:45", "open": 2545.14, "high": 2565.45, "low": 2540.12, "close": 2562.14, "volume": 180 },
+    { "time": "11:00", "open": 2562.14, "high": 2580.45, "low": 2555.12, "close": 2575.14, "volume": 140 },
+    { "time": "11:15", "open": 2575.14, "high": 2598.45, "low": 2570.12, "close": 2590.30, "volume": 210 },
+    { "time": "11:30", "open": 2590.30, "high": 2610.45, "low": 2585.12, "close": 2605.14, "volume": 190 },
+    { "time": "11:45", "open": 2605.14, "high": 2620.45, "low": 2595.12, "close": 2600.30, "volume": 160 },
+    { "time": "12:00", "open": 2600.30, "high": 2615.45, "low": 2580.12, "close": 2590.14, "volume": 230 },
+    { "time": "12:15", "open": 2590.14, "high": 2605.45, "low": 2575.12, "close": 2582.14, "volume": 170 }
+  ],
+  "orderBook": {
+    "asks": [
+      { "price": 0.039250, "amount": 1.25, "total": 1.25 },
+      { "price": 0.039245, "amount": 0.85, "total": 2.10 },
+      { "price": 0.039240, "amount": 2.45, "total": 4.55 },
+      { "price": 0.039235, "amount": 0.50, "total": 5.05 },
+      { "price": 0.039230, "amount": 1.12, "total": 6.17 },
+      { "price": 0.039225, "amount": 3.20, "total": 9.37 },
+      { "price": 0.039220, "amount": 0.94, "total": 10.31 },
+      { "price": 0.039215, "amount": 1.50, "total": 11.81 }
+    ],
+    "bids": [
+      { "price": 0.039190, "amount": 2.10, "total": 2.10 },
+      { "price": 0.039185, "amount": 1.45, "total": 3.55 },
+      { "price": 0.039180, "amount": 0.78, "total": 4.33 },
+      { "price": 0.039175, "amount": 3.50, "total": 7.83 },
+      { "price": 0.039170, "amount": 1.20, "total": 9.03 },
+      { "price": 0.039165, "amount": 0.65, "total": 9.68 },
+      { "price": 0.039160, "amount": 2.40, "total": 12.08 },
+      { "price": 0.039155, "amount": 1.10, "total": 13.18 }
+    ]
+  },
+  "trades": [
+    { "id": "t1", "time": "Just now", "type": "buy", "price": 0.039210, "amount": 0.45, "total": 0.0176 },
+    { "id": "t2", "time": "1m ago", "type": "sell", "price": 0.039195, "amount": 1.20, "total": 0.0470 },
+    { "id": "t3", "time": "2m ago", "type": "buy", "price": 0.039205, "amount": 0.85, "total": 0.0333 },
+    { "id": "t4", "time": "4m ago", "type": "sell", "price": 0.039200, "amount": 2.45, "total": 0.0960 },
+    { "id": "t5", "time": "5m ago", "type": "buy", "price": 0.039215, "amount": 0.12, "total": 0.0047 }
+  ]
+}

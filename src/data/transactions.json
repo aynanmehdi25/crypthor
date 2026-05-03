@@ -1,0 +1,21 @@
+[
+  {
+    "id": "tx1",
+    "type": "buy",
+    "asset": "BTC",
+    "amount": 0.05,
+    "price": 63100.00,
+    "date": "2026-05-01T10:00:00Z",
+    "status": "completed"
+  },
+  {
+    "id": "tx2",
+    "type": "swap",
+    "fromAsset": "ETH",
+    "toAsset": "SOL",
+    "fromAmount": 1.5,
+    "toAmount": 24.2,
+    "date": "2026-05-02T14:30:00Z",
+    "status": "completed"
+  }
+]
